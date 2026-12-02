@@ -19,6 +19,13 @@
   "accepted_upstream": [
     {
       "author": "JoanAbad82",
+      "number": 18,
+      "repo": "tonydzi/awesome-verified-agents",
+      "title": "fix(docs): restore Agent Retry Rodeo table row",
+      "url": "https://github.com/tonydzi/awesome-verified-agents/pull/18"
+    },
+    {
+      "author": "JoanAbad82",
       "number": 7,
       "repo": "evapatel123/GitScope",
       "title": "fix: distinguish unavailable README evidence from absence",
@@ -40,13 +47,6 @@
     },
     {
       "author": "JoanAbad82",
-      "number": 40,
-      "repo": "Git-FED/MuseAi-Skills-Guide",
-      "title": "Validate ledger evidence and unavailable byte values",
-      "url": "https://github.com/Git-FED/MuseAi-Skills-Guide/pull/40"
-    },
-    {
-      "author": "JoanAbad82",
       "number": 185,
       "repo": "rakeshnitb23/toolism",
       "title": "test(rules): cover generated schema invariants (#147)",
@@ -63,6 +63,6 @@
     }
   ],
   "external_inbound": [],
-  "generated_at": "2026-11-28T16:14:55Z",
+  "generated_at": "2026-12-01T22:27:59Z",
   "schema": "GITHUB_PORTFOLIO_PULSE_V1"
 }
