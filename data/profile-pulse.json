@@ -19,6 +19,13 @@
   "accepted_upstream": [
     {
       "author": "JoanAbad82",
+      "number": 8,
+      "repo": "evapatel123/GitScope",
+      "title": "fix: disclose incomplete repository coverage (#5)",
+      "url": "https://github.com/evapatel123/GitScope/pull/8"
+    },
+    {
+      "author": "JoanAbad82",
       "number": 187,
       "repo": "aakash1552005/rerunner",
       "title": "feat(openai): support Responses API streaming token accounting",
@@ -44,13 +51,6 @@
       "repo": "tonydzi/awesome-verified-agents",
       "title": "fix(docs): restore Agent Retry Rodeo table row",
       "url": "https://github.com/tonydzi/awesome-verified-agents/pull/18"
-    },
-    {
-      "author": "JoanAbad82",
-      "number": 7,
-      "repo": "evapatel123/GitScope",
-      "title": "fix: distinguish unavailable README evidence from absence",
-      "url": "https://github.com/evapatel123/GitScope/pull/7"
     }
   ],
   "contribution_tasks": [
@@ -63,6 +63,6 @@
     }
   ],
   "external_inbound": [],
-  "generated_at": "2026-12-05T16:26:21Z",
+  "generated_at": "2026-12-06T16:26:43Z",
   "schema": "GITHUB_PORTFOLIO_PULSE_V1"
 }
