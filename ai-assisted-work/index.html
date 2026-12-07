@@ -35,10 +35,10 @@
         <div class="cv-hero-layout">
           <div class="cv-hero-copy">
             <p class="eyebrow">AI-Assisted Product Builder</p>
-            <h2>AI-Assisted Product Builder for practical product execution.</h2>
+            <h2>Reproducible validation for AI-assisted software.</h2>
             <p>
-              A practical profile for teams hiring someone who can direct AI-assisted work from
-              idea to shipped product with clear scope, quality checks and accountable delivery.
+              I help teams reproduce software failures, verify AI-assisted changes and establish
+              acceptance criteria before relying on generated outputs or automated workflows.
             </p>
             <p>
               I build practical digital products by combining product judgment, structured context,
@@ -71,12 +71,60 @@
         </div>
         <div class="evidence-strip" aria-label="Proof of work">
           <span>Proof of work</span>
+          <span>Rerunner (accepted upstream)</span>
+          <span>GitScope (accepted upstream)</span>
           <span>RealityGap</span>
           <span>MTGSynergy</span>
           <span>Affiliate Friction Auditor</span>
           <span>SpectralCode</span>
           <span>Programación Práctica</span>
           <span>GitHub Hidden Gems</span>
+        </div>
+      </section>
+      <!-- VERIFIED_COMMERCIAL_VALIDATION_CASE_V1 -->
+      <section id="validation-service-example" class="cv-section" aria-labelledby="validation-case-heading">
+        <div class="section-heading">
+          <p class="eyebrow">Example of a scoped professional engagement</p>
+          <h2 id="validation-case-heading">Reproducible validation of an AI-assisted workflow</h2>
+          <p>A bounded example of how an existing system can be reviewed before a team relies on its output. This is a proposed service format illustrated with public engineering evidence, not a completed client engagement.</p>
+        </div>
+        <div class="cv-grid">
+          <article class="cv-card">
+            <h3>Rerunner — agent resilience</h3>
+            <p><strong>Problem:</strong> Agent workflows need reproducible tests for provider errors and interrupted streams, not just successful responses.</p>
+            <p><strong>Accepted contribution:</strong> Deterministic fault injection and terminal stream failures in <a href="https://github.com/aakash1552005/rerunner/pull/190" target="_blank" rel="noopener noreferrer">merged PR #190</a>. The maintainer <a href="https://github.com/aakash1552005/rerunner/pull/190#pullrequestreview-6221712225" target="_blank" rel="noopener noreferrer">approved the architecture and tests</a>, noting all 17 CI checks green across Linux, macOS and Windows.</p>
+            <p class="note">Synthetic replay validation, not a guarantee of live-provider or agent reliability.</p>
+          </article>
+          <article class="cv-card">
+            <h3>GitScope — trustworthy evidence</h3>
+            <p><strong>Problem:</strong> Partial repository data and substring matches can produce misleading assessments.</p>
+            <p><strong>Accepted contributions:</strong> <a href="https://github.com/evapatel123/GitScope/pull/8" target="_blank" rel="noopener noreferrer">Merged PR #8</a> discloses incomplete coverage; <a href="https://github.com/evapatel123/GitScope/pull/17" target="_blank" rel="noopener noreferrer">merged PR #17</a> corrects false-positive technology matches caused by substring matching. The latter reports 67 passing tests, including 19 new cases, and unchanged unrelated audit output in five synthetic API fixtures.</p>
+            <p class="note">Repository evidence and lexical matches are not proof of an individual's proficiency.</p>
+          </article>
+          <article class="cv-card">
+            <h3>Potential deliverable</h3>
+            <p>For an authorized, scoped assignment: acceptance criteria, test-vector inventory, reproducible pass/fail commands, prioritized findings, explicit limitations, and a concise remediation proposal. Client-specific results and timings would be determined only after a real engagement.</p>
+          </article>
+          <article class="cv-card">
+            <h3>Request a scoped assessment</h3>
+            <p>Share the system type, a brief description of the failure or validation question, available non-sensitive artifacts and relevant constraints. Written, asynchronous inquiries are welcome. Feasibility, price, schedule and confidentiality terms require individual evaluation. No guarantee of certification, security or commercial outcome.</p>
+            <a href="mailto:abadbatallajoan@gmail.com?subject=Scoped%20AI%20workflow%20validation%20inquiry" class="button">Discuss an assessment</a>
+            <p class="note">Email: <span>abadbatallajoan</span> [at] <span>gmail.com</span>. Please do not send credentials or confidential artifacts before scope is agreed.</p>
+          </article>
+          <article class="cv-card">
+            <h3>Problem and scope</h3>
+            <p>Scope: verify that an existing GitHub Action interprets configuration inputs consistently before diagnostics and tool checks. The accepted StellarDevTools Doctor Action change addressed boolean input parsing, retained existing defaults, and added regression coverage. This was not a full-project audit or unrestricted agent access.</p>
+          </article>
+          <article class="cv-card">
+            <h3>Accepted external contribution and reproducible checks</h3>
+            <p><strong>Upstream result:</strong> StellarDevTools/stellar-devkit <a href="https://github.com/StellarDevTools/stellar-devkit/pull/87" target="_blank" rel="noopener noreferrer">PR #87</a> was merged on 3 November 2026. The six-file change strictly validates <code>fail-on-error</code> and <code>check-tools</code> boolean inputs before diagnostics, preserves defaults, and adds regression tests.</p>
+            <p><strong>Evidence and limits:</strong> The PR reports 140/140 local tests on Windows and Linux, lint, typecheck and byte-for-byte bundle reproduction. These are contributor-reported checks; the upstream merge confirms acceptance, not an independent security certification, a full-project audit or a paid client engagement.</p>
+            <a href="https://github.com/StellarDevTools/stellar-devkit/pull/87" class="button" target="_blank" rel="noopener noreferrer">Inspect merged upstream PR #87</a>
+            <p><strong>Independent diagnostic contribution:</strong> In <a href="https://github.com/pydantic/pydantic-ai/issues/14283#issuecomment-7129782397" target="_blank" rel="noopener noreferrer">Pydantic AI issue #14283</a>, I reproduced a Redis 8.12.0 cluster startup failure using exact image digests and isolated containers. Two of two trials per configuration confirmed that Redis 8.10.3 started, 8.12.0 failed, and 8.12.0 started with a test-only cluster-bus setting. My report covered basic cluster behavior, not the full integration suite or GitHub Actions.</p>
+            <p><strong>Upstream outcome:</strong> Maintainer dsfaccini's <a href="https://github.com/pydantic/pydantic-ai/pull/15081" target="_blank" rel="noopener noreferrer">PR #15081</a>, merged on 28 November 2026, applied the same test-only setting with the cluster bus port unpublished and closed the issue. The main CI digest pin was retained. The diagnosis is my contribution; the merged implementation is the maintainer's. This is not a production security recommendation or a client engagement.</p>
+            <p class="note">Additional bounded evidence: GitHub Hidden Gems includes an accepted community contribution with valid/invalid RUN_CANDIDATES_V1 schema fixtures and focused tests.</p>
+            <a href="https://github.com/JoanAbad82/github-hidden-gems/pull/33" class="button" target="_blank" rel="noopener noreferrer">Inspect supporting schema fixtures PR #33</a>
+          </article>
         </div>
       </section>
       <section class="cv-section">
@@ -321,39 +369,6 @@
             <p><strong>Evidence:</strong> 22 synthetic tests passed in GitHub Actions on Windows Server 2022 and Ubuntu 24.04. Reproducible fixtures and machine-readable PASS/FAIL decisions.</p>
             <p class="note">No GPU telemetry acquisition, CUDA execution, physical isolation certification or benchmark performance claims.</p>
             <a href="https://github.com/JoanAbad82/gpu-telemetry-gates" class="button" target="_blank" rel="noopener noreferrer">Inspect source and CI</a>
-          </article>
-        </div>
-      </section>
-      <!-- VERIFIED_COMMERCIAL_VALIDATION_CASE_V1 -->
-      <section id="validation-service-example" class="cv-section" aria-labelledby="validation-case-heading">
-        <div class="section-heading">
-          <p class="eyebrow">Example of a scoped professional engagement</p>
-          <h2 id="validation-case-heading">Reproducible validation of an AI-assisted workflow</h2>
-          <p>A bounded example of how an existing system can be reviewed before a team relies on its output. This is a proposed service format illustrated with public engineering evidence, not a completed client engagement.</p>
-        </div>
-        <div class="cv-grid">
-          <article class="cv-card">
-            <h3>Problem and scope</h3>
-            <p>Scope: verify that an existing GitHub Action interprets configuration inputs consistently before diagnostics and tool checks. The accepted StellarDevTools Doctor Action change addressed boolean input parsing, retained existing defaults, and added regression coverage. This was not a full-project audit or unrestricted agent access.</p>
-          </article>
-          <article class="cv-card">
-            <h3>Accepted external contribution and reproducible checks</h3>
-            <p><strong>Upstream result:</strong> StellarDevTools/stellar-devkit <a href="https://github.com/StellarDevTools/stellar-devkit/pull/87" target="_blank" rel="noopener noreferrer">PR #87</a> was merged on 3 November 2026. The six-file change strictly validates <code>fail-on-error</code> and <code>check-tools</code> boolean inputs before diagnostics, preserves defaults, and adds regression tests.</p>
-            <p><strong>Evidence and limits:</strong> The PR reports 140/140 local tests on Windows and Linux, lint, typecheck and byte-for-byte bundle reproduction. These are contributor-reported checks; the upstream merge confirms acceptance, not an independent security certification, a full-project audit or a paid client engagement.</p>
-            <a href="https://github.com/StellarDevTools/stellar-devkit/pull/87" class="button" target="_blank" rel="noopener noreferrer">Inspect merged upstream PR #87</a>
-            <p><strong>Independent diagnostic contribution:</strong> In <a href="https://github.com/pydantic/pydantic-ai/issues/14283#issuecomment-7129782397" target="_blank" rel="noopener noreferrer">Pydantic AI issue #14283</a>, I reproduced a Redis 8.12.0 cluster startup failure using exact image digests and isolated containers. Two of two trials per configuration confirmed that Redis 8.10.3 started, 8.12.0 failed, and 8.12.0 started with a test-only cluster-bus setting. My report covered basic cluster behavior, not the full integration suite or GitHub Actions.</p>
-            <p><strong>Upstream outcome:</strong> Maintainer dsfaccini's <a href="https://github.com/pydantic/pydantic-ai/pull/15081" target="_blank" rel="noopener noreferrer">PR #15081</a>, merged on 28 November 2026, applied the same test-only setting with the cluster bus port unpublished and closed the issue. The main CI digest pin was retained. The diagnosis is my contribution; the merged implementation is the maintainer's. This is not a production security recommendation or a client engagement.</p>
-            <p class="note">Additional bounded evidence: GitHub Hidden Gems includes an accepted community contribution with valid/invalid RUN_CANDIDATES_V1 schema fixtures and focused tests.</p>
-            <a href="https://github.com/JoanAbad82/github-hidden-gems/pull/33" class="button" target="_blank" rel="noopener noreferrer">Inspect supporting schema fixtures PR #33</a>
-          </article>
-          <article class="cv-card">
-            <h3>Potential deliverable</h3>
-            <p>For an authorized, scoped assignment: acceptance criteria, test-vector inventory, reproducible pass/fail commands, prioritized findings, explicit limitations, and a concise remediation proposal. Client-specific results and timings would be determined only after a real engagement.</p>
-          </article>
-          <article class="cv-card">
-            <h3>Request a scoped assessment</h3>
-            <p>Share the system type, available artifacts, desired acceptance criteria and relevant constraints. Feasibility, price, schedule and confidentiality terms require individual evaluation. No guarantee of certification, security or commercial outcome.</p>
-            <a href="mailto:abadbatallajoan@gmail.com?subject=Scoped%20AI%20workflow%20validation%20inquiry" class="button">Discuss an assessment</a>
           </article>
         </div>
       </section>
