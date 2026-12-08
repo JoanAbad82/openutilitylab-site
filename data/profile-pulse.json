@@ -19,6 +19,20 @@
   "accepted_upstream": [
     {
       "author": "JoanAbad82",
+      "number": 17,
+      "repo": "evapatel123/GitScope",
+      "title": "fix: match complete technology tokens in project recommendations",
+      "url": "https://github.com/evapatel123/GitScope/pull/17"
+    },
+    {
+      "author": "JoanAbad82",
+      "number": 190,
+      "repo": "aakash1552005/rerunner",
+      "title": "feat(fuzz): add deterministic cassette fault injection and terminal stream aborts",
+      "url": "https://github.com/aakash1552005/rerunner/pull/190"
+    },
+    {
+      "author": "JoanAbad82",
       "number": 8,
       "repo": "evapatel123/GitScope",
       "title": "fix: disclose incomplete repository coverage (#5)",
@@ -37,20 +51,6 @@
       "repo": "aakash1552005/rerunner",
       "title": "feat(eval): generate concurrent synthetic HTTP replay workloads",
       "url": "https://github.com/aakash1552005/rerunner/pull/184"
-    },
-    {
-      "author": "JoanAbad82",
-      "number": 180,
-      "repo": "aakash1552005/rerunner",
-      "title": "feat(ci): detect recorded cost regressions",
-      "url": "https://github.com/aakash1552005/rerunner/pull/180"
-    },
-    {
-      "author": "JoanAbad82",
-      "number": 18,
-      "repo": "tonydzi/awesome-verified-agents",
-      "title": "fix(docs): restore Agent Retry Rodeo table row",
-      "url": "https://github.com/tonydzi/awesome-verified-agents/pull/18"
     }
   ],
   "contribution_tasks": [
@@ -63,6 +63,6 @@
     }
   ],
   "external_inbound": [],
-  "generated_at": "2026-12-06T16:26:43Z",
+  "generated_at": "2026-12-07T20:51:14Z",
   "schema": "GITHUB_PORTFOLIO_PULSE_V1"
 }
