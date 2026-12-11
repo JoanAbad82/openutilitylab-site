@@ -19,6 +19,20 @@
   "accepted_upstream": [
     {
       "author": "JoanAbad82",
+      "number": 7,
+      "repo": "tonydzi/harness-abc-bench",
+      "title": "test: reject shallow repositories in keep rate measurement",
+      "url": "https://github.com/tonydzi/harness-abc-bench/pull/7"
+    },
+    {
+      "author": "JoanAbad82",
+      "number": 678,
+      "repo": "chrisguidry/docket",
+      "title": "Fix dependency injection for positional-only task parameters",
+      "url": "https://github.com/chrisguidry/docket/pull/678"
+    },
+    {
+      "author": "JoanAbad82",
       "number": 111,
       "repo": "RimantasZ/contextspy",
       "title": "fix(db): repair legacy provider-response index",
@@ -37,20 +51,6 @@
       "repo": "evapatel123/GitScope",
       "title": "fix: match complete technology tokens in project recommendations",
       "url": "https://github.com/evapatel123/GitScope/pull/17"
-    },
-    {
-      "author": "JoanAbad82",
-      "number": 190,
-      "repo": "aakash1552005/rerunner",
-      "title": "feat(fuzz): add deterministic cassette fault injection and terminal stream aborts",
-      "url": "https://github.com/aakash1552005/rerunner/pull/190"
-    },
-    {
-      "author": "JoanAbad82",
-      "number": 8,
-      "repo": "evapatel123/GitScope",
-      "title": "fix: disclose incomplete repository coverage (#5)",
-      "url": "https://github.com/evapatel123/GitScope/pull/8"
     }
   ],
   "contribution_tasks": [
@@ -63,6 +63,6 @@
     }
   ],
   "external_inbound": [],
-  "generated_at": "2026-12-09T22:32:13Z",
+  "generated_at": "2026-12-11T00:19:04Z",
   "schema": "GITHUB_PORTFOLIO_PULSE_V1"
 }
