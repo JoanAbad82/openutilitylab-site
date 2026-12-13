@@ -57,7 +57,7 @@
       });
       toolbar.append(button);
     }
-    document.body.append(toolbar);
+    (document.getElementById("oul-theme-slot") || document.body).append(toolbar);
     apply();
   }
   if (document.readyState === "loading") {
