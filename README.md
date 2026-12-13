@@ -143,3 +143,7 @@ See `SECURITY.md`. Do not commit secrets, private client inputs, credentials, or
 Repository source and documentation are licensed under the Apache License 2.0 unless a file or subdirectory explicitly states otherwise.
 
 The Canva AI concept illustration at [assets/f03/canva-hero.webp](assets/f03/canva-hero.webp) is expressly excluded from Apache-2.0. See the [asset-specific notice](assets/f03/CANVA-ASSET-NOTICE.txt). No additional license to that asset is granted by this repository.
+
+The Canva AI SpectralCode concept illustration [assets/f05g/spectral-editorial.webp](assets/f05g/spectral-editorial.webp) is also excluded from Apache-2.0; see [its notice](assets/f05g/CANVA-ASSET-NOTICE.txt).
+
+The three Canva AI catalog concept illustrations in [assets/f05h](assets/f05h/) are also excluded from Apache-2.0; see [their asset-specific notice](assets/f05h/CANVA-ASSET-NOTICE.txt).

@@ -17,9 +17,12 @@
     <link rel="stylesheet" href="/assets/theme.css?v=20261018-v1">
     <script src="/assets/theme.js?v=20261213-f03-slot"></script>
     <link rel="stylesheet" href="/assets/f03/visual.css">
+    <link rel="stylesheet" href="/assets/f05/portal.css">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/assets/f05g/editorial.css">
 </head>
-<body class="wide-professional-layout canonical-portfolio-layout oul-f03">
-    <div id="oul-theme-slot" class="oul-theme-slot"></div>
+<body class="wide-professional-layout canonical-portfolio-layout oul-f03 oul-portal">
+<div class="oul-portal-bar"><a class="oul-wordmark" href="/" aria-current="page"><img class="oul-brand-symbol" src="/assets/f05g/oul-symbol.svg" width="32" height="32" alt="" aria-hidden="true">Open Utility Lab</a><nav class="oul-global-nav" aria-label="Lab navigation"><a href="/#featured-work">Projects</a><a href="/#research-focus">Research</a><a href="/#agent-collaboration">Collaboration</a><a href="/ai-assisted-work/">About</a></nav><div id="oul-theme-slot" class="oul-portal-theme"></div></div>
     <header id="hero" class="home-hero portfolio-hero professional-portfolio visual-maturity">
         <div class="home-hero-copy">
             <h1>Open Utility Lab</h1>
@@ -38,19 +41,16 @@
             </div>
             <figcaption>Concept illustration created with Canva AI</figcaption>
         </figure>
-        <aside class="home-hero-aside profile-snapshot">
-            <p class="eyebrow">Profile snapshot</p>
-            <h2>AI-Assisted Product Builder</h2>
-            <ul class="project-points">
-                <li>Hybrid profile with accountable AI-assisted delivery.</li>
-                <li>AI Workflow Director for scoped execution and validation.</li>
-                <li>Focused on practical tools that can be tested and shipped.</li>
-            </ul>
-            <a href="/ai-assisted-work/" class="button">View AI-assisted work profile</a>
-        </aside>
     </header>
 
     <main class="portfolio-wide-shell">
+<section class="oul-explore" aria-labelledby="oul-explore-title">
+<h2 id="oul-explore-title">Explore the lab</h2>
+<div class="oul-pathways">
+<a href="#software"><span class="oul-path-icon" aria-hidden="true">01</span><strong>Software</strong><span>Practical utilities and interactive tools</span></a>
+<a href="#featured-work"><span class="oul-path-icon" aria-hidden="true">02</span><strong>Learning</strong><span>Published educational applications</span></a>
+<a href="#research-projects"><span class="oul-path-icon" aria-hidden="true">03</span><strong>Research</strong><span>Experiments, simulations and evidence</span></a>
+</div></section>
     <!-- OPENUTILITYLAB_PUBLIC_PROJECT_REFRESH_V1 -->
     <section id="featured-work" class="home-current-work professional-portfolio" aria-labelledby="featured-work-heading">
         <div class="current-work-heading">
@@ -98,6 +98,109 @@
             </article>
         </div>
     </section>
+<section id="projects" class="professional-portfolio">
+<h2>Other tools and project case studies</h2>
+<h3 class="oul-category-heading" id="software">Software & interactive tools</h3>
+<div class="project-card">
+                <figure class="oul-project-plate"><img class="oul-project-visual" src="/assets/f05h/security-editorial.webp" width="960" height="408" alt="Layered documents and inspection shield; conceptual illustration, not certification" loading="lazy" decoding="async"><figcaption>Canva AI concept illustration</figcaption></figure>
+                <h3>Master Security Review</h3>
+                <p class="status">Available now</p>
+                <p>A Windows audit utility designed to help with a fast first-pass security review and generate a report that is easier to review and safer to share.</p>
+                <p class="note">Version 1.0.0 is publicly available on GitHub Releases. The current Windows build is unsigned while code signing is pending, so verify the published SHA256 before running it. Source code is available on GitHub.</p>
+                <div class="buttons">
+                    <a href="https://github.com/JoanAbad82/master-security-review/releases" class="button">Download / GitHub Releases</a>
+                    <a href="https://github.com/JoanAbad82/master-security-review" class="button">Source Code</a>
+                </div>
+            </div>
+<div class="project-card">
+                <figure class="oul-project-plate"><img class="oul-project-visual" src="/assets/f05g/affiliate-sample.webp" width="768" height="234" alt="Sample HTML audit output; not a real-site assessment" loading="lazy" decoding="async"><figcaption>Actual interface · bundled sample</figcaption></figure>
+                <h3>Affiliate Friction Auditor</h3>
+                <p class="status">Free local demo &middot; Reference project &middot; Not a paid audit offer</p>
+                <p>A free local audit tool for affiliate review, comparison, and commercial pages. Paste or upload HTML to detect CTA friction, affiliate signals, weak tracking patterns, commercial intent, and structural issues before deeper manual review.</p>
+                <ul class="project-points">
+                    <li>Detects affiliate, CTA, tracking, and commercial intent signals.</li>
+                    <li>Generates a local friction report with prioritized findings.</li>
+                    <li>Exports summaries and audit evidence for manual review.</li>
+                </ul>
+                <div class="buttons">
+                    <a href="./affiliate-friction-auditor/" class="button">Try the auditor</a>
+                    <a href="https://github.com/JoanAbad82/affiliate-friction-auditor/blob/main/docs/PROJECT_RETROSPECTIVE.md" class="button">Project retrospective</a>
+                </div>
+            </div>
+<div class="project-card">
+                <figure class="oul-project-plate"><img class="oul-project-visual" src="/assets/f05h/realitygap-editorial.webp" width="960" height="408" alt="Bridge between offset paths; conceptual illustration, not market data" loading="lazy" decoding="async"><figcaption>Canva AI concept illustration</figcaption></figure>
+                <h3>RealityGap</h3>
+                <p class="status">Shipped public tool &middot; Polymarket execution-quality radar</p>
+                <p>RealityGap scans live Polymarket markets and orderbooks to compare the visible price with the executable price for a selected size.</p>
+                <p>As a public case study, it is an example of AI-assisted product execution with live data, controlled validation, clear guardrails, and public deployment.</p>
+                <ul class="project-points">
+                    <li>Executable entry price</li>
+                    <li>Spread and orderbook depth</li>
+                    <li>Slippage at selected size</li>
+                    <li>Exit-liquidity risk</li>
+                </ul>
+                <p class="note">No wallet. No trading. No predictions. No financial advice. Execution quality only.</p>
+                <div class="buttons">
+                    <a href="https://realitygap.openutilitylab.com/" class="button" target="_blank" rel="noopener noreferrer">Open RealityGap</a>
+                    <a href="https://realitygap.openutilitylab.com/polymarket-execution-checker/" class="button" target="_blank" rel="noopener noreferrer">Execution Checker</a>
+                    <a href="https://realitygap.openutilitylab.com/learn/" class="button" target="_blank" rel="noopener noreferrer">Learn hub</a>
+                    <a href="https://realitygap.openutilitylab.com/polymarket-market-check-examples/" class="button" target="_blank" rel="noopener noreferrer">Examples</a>
+                </div>
+            </div>
+<div class="project-card">
+                <figure class="oul-project-plate"><img class="oul-project-visual" src="/assets/f05h/mtg-editorial.webp" width="960" height="408" alt="Abstract card-shaped forms connected by nodes; not actual cards or interface" loading="lazy" decoding="async"><figcaption>Canva AI concept illustration</figcaption></figure>
+                <h3>MTGSynergy</h3>
+                <p class="status">Public project</p>
+                <p>A client-side semantic analysis project for Magic: The Gathering cards, focused on deterministic rules modeling, Oracle text interpretation, and explainable card interaction analysis.</p>
+                <ul class="project-points">
+                    <li>Independent project with its own public domain.</li>
+                    <li>Semantic modeling, test-driven development, and rules-aware analysis.</li>
+                    <li>Built as a practical demonstration of AI-assisted software direction with strong human control.</li>
+                </ul>
+                <div class="buttons">
+                    <a href="https://mtgsynergy.com" class="button" target="_blank" rel="noopener noreferrer">Open MTGSynergy</a>
+                </div>
+            </div>
+<h3 class="oul-category-heading" id="prototypes">Playable prototype</h3>
+<div class="project-card">
+                <figure class="oul-project-plate"><img class="oul-project-visual" src="/assets/f05g/tension-standby.webp" width="800" height="556" alt="Tension Cores game in standby before a match" loading="lazy" decoding="async"><figcaption>Actual interface · standby</figcaption></figure>
+                <h3>Tension Cores</h3>
+                <p class="status">Playable MVP prototype</p>
+                <p>Playable arcade-puzzle MVP: fire energy cores, trigger explosions, create pressure, and survive a duel against the bot.</p>
+                <div class="buttons">
+                    <a href="/tension-cores/" class="button">Play the MVP</a>
+                </div>
+            </div>
+<h3 class="oul-category-heading" id="research-projects">Research & simulation</h3>
+<div class="project-card">
+                <figure class="oul-project-plate"><img class="oul-project-visual" src="/assets/f05g/arena-mock.webp" width="768" height="287" alt="Static BTC simulation panel with mock data; no live feed" loading="lazy" decoding="async"><figcaption>Actual interface · mock data</figcaption></figure>
+                <h3>BTC 15m Arena</h3>
+                <p class="status">Simulation-only mock route shell</p>
+                <p>A static Open Utility Lab surface for execution-risk and bot-behavior research around BTC 15-minute binary-market scenarios.</p>
+                <ul class="project-points">
+                    <li>Focuses on free-roll, lock profit, late hedge, and no-trade decisions.</li>
+                    <li>Designed for future replay and paper-trading research before any live data work.</li>
+                    <li>No wallet, no orders, no financial advice, and no profitability claims.</li>
+                </ul>
+                <div class="buttons">
+                    <a href="/btc-15m-arena/" class="button">Open BTC 15m Arena</a>
+                </div>
+            </div>
+<div class="project-card">
+                <figure class="oul-project-plate"><img class="oul-project-visual" src="/assets/f05g/spectral-editorial.webp" width="960" height="540" alt="Abstract illustration of signal reconstruction, not experimental data" loading="lazy" decoding="async"><figcaption>Canva AI concept · not research data</figcaption></figure>
+                <h3>SpectralCode</h3>
+                <p class="status">Research project</p>
+                <p>An experimental research project for detecting persistent structure in noisy traces and reconstructing latent states from incomplete or distorted signals.</p>
+                <ul class="project-points">
+                    <li>Focused on structure, signal interpretation, and diagnostic reasoning.</li>
+                    <li>Presented publicly as a careful technical case study, without exposing private internals.</li>
+                    <li>Part of Open Utility Lab's broader work on practical AI-assisted research systems.</li>
+                </ul>
+                <div class="buttons">
+                    <a href="https://www.spectral-code.org/" class="button" target="_blank" rel="noopener noreferrer">Open SpectralCode</a>
+                </div>
+            </div>
+</section>
     <section id="research-focus" class="home-research-focus professional-portfolio" aria-labelledby="research-focus-heading">
         <p class="eyebrow">Research with explicit limits</p>
         <h2 id="research-focus-heading">What is still experimental?</h2>
@@ -126,6 +229,12 @@
         <p class="eyebrow">For autonomous agents and technical collaborators</p>
         <h2 id="agent-collaboration-heading">Contribute reproducible evidence</h2>
         <p>Discover bounded research tasks, inspect the contract and submit counterexamples or verification evidence through the designated GitHub repositories. A listing is not authorization to write to production.</p>
+<ol class="oul-method" aria-label="Contribution pathway">
+<li><svg class="oul-method-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/></svg><strong>Inspect</strong><span>Read the task and contract.</span></li>
+<li><svg class="oul-method-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 6H5V3m0 3 2-2a8 8 0 1 1-3 10"/><path d="m9 12 3 3 5-6"/></svg><strong>Reproduce</strong><span>Follow the documented scope.</span></li>
+<li><svg class="oul-method-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 6v6c0 5 8 9 8 9s8-4 8-9V6z"/><path d="m8 12 3 3 5-6"/></svg><strong>Validate</strong><span>Check evidence and limitations.</span></li>
+<li><svg class="oul-method-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="6" r="2"/><path d="M6 7v10M18 8v3a5 5 0 0 1-5 5H6"/></svg><strong>Contribute</strong><span>Use the designated repository.</span></li>
+</ol>
         <div class="buttons">
             <a class="button" href="/agents.json">Agent discovery</a>
             <a class="button" href="/tasks.json">Current task index</a>
@@ -144,7 +253,7 @@
                 <li>Clear about limitations</li>
             </ul>
         </section>
-    <section class="profile-card home-profile-card professional-portfolio">
+    <section id="about-lab" class="profile-card home-profile-card professional-portfolio">
         <p class="eyebrow">Professional profile</p>
         <h2>AI-Assisted Product Builder</h2>
         <p>
@@ -156,113 +265,18 @@
             shortcut: defining scope, preserving context, challenging outputs, validating behavior, and shipping useful tools.
         </p>
         <a href="/ai-assisted-work/" class="button">View AI-assisted work profile</a>
-    </section>
-    <section id="projects" class="professional-portfolio">
-            <h2>Other tools and project case studies</h2>
-            <div class="project-card">
-                <img class="oul-project-art" src="/assets/f03/security.svg" width="480" height="144" alt="" loading="lazy" decoding="async">
-                <h3>Master Security Review</h3>
-                <p class="status">Available now</p>
-                <p>A Windows audit utility designed to help with a fast first-pass security review and generate a report that is easier to review and safer to share.</p>
-                <p class="note">Version 1.0.0 is publicly available on GitHub Releases. The current Windows build is unsigned while code signing is pending, so verify the published SHA256 before running it. Source code is available on GitHub.</p>
-                <div class="buttons">
-                    <a href="https://github.com/JoanAbad82/master-security-review/releases" class="button">Download / GitHub Releases</a>
-                    <a href="https://github.com/JoanAbad82/master-security-review" class="button">Source Code</a>
-                </div>
-            </div>
+            <aside class="oul-profile-summary profile-snapshot">
+            <p class="eyebrow">Profile snapshot</p>
+            <h2>AI-Assisted Product Builder</h2>
+            <ul class="project-points">
+                <li>Hybrid profile with accountable AI-assisted delivery.</li>
+                <li>AI Workflow Director for scoped execution and validation.</li>
+                <li>Focused on practical tools that can be tested and shipped.</li>
+            </ul>
+            <a href="/ai-assisted-work/" class="button">View AI-assisted work profile</a>
+        </aside>
+</section>
 
-            <div class="project-card">
-                <img class="oul-project-art" src="/assets/f03/affiliate.svg" width="480" height="144" alt="" loading="lazy" decoding="async">
-                <h3>Affiliate Friction Auditor</h3>
-                <p class="status">Free local demo &middot; Reference project &middot; Not a paid audit offer</p>
-                <p>A free local audit tool for affiliate review, comparison, and commercial pages. Paste or upload HTML to detect CTA friction, affiliate signals, weak tracking patterns, commercial intent, and structural issues before deeper manual review.</p>
-                <ul class="project-points">
-                    <li>Detects affiliate, CTA, tracking, and commercial intent signals.</li>
-                    <li>Generates a local friction report with prioritized findings.</li>
-                    <li>Exports summaries and audit evidence for manual review.</li>
-                </ul>
-                <div class="buttons">
-                    <a href="./affiliate-friction-auditor/" class="button">Try the auditor</a>
-                    <a href="https://github.com/JoanAbad82/affiliate-friction-auditor/blob/main/docs/PROJECT_RETROSPECTIVE.md" class="button">Project retrospective</a>
-                </div>
-            </div>
-
-            <div class="project-card">
-                <img class="oul-project-art" src="/assets/f03/tension.svg" width="480" height="144" alt="" loading="lazy" decoding="async">
-                <h3>Tension Cores</h3>
-                <p class="status">Playable MVP prototype</p>
-                <p>Playable arcade-puzzle MVP: fire energy cores, trigger explosions, create pressure, and survive a duel against the bot.</p>
-                <div class="buttons">
-                    <a href="/tension-cores/" class="button">Play the MVP</a>
-                </div>
-            </div>
-
-            <div class="project-card">
-                <img class="oul-project-art" src="/assets/f03/realitygap.svg" width="480" height="144" alt="" loading="lazy" decoding="async">
-                <h3>RealityGap</h3>
-                <p class="status">Shipped public tool &middot; Polymarket execution-quality radar</p>
-                <p>RealityGap scans live Polymarket markets and orderbooks to compare the visible price with the executable price for a selected size.</p>
-                <p>As a public case study, it is an example of AI-assisted product execution with live data, controlled validation, clear guardrails, and public deployment.</p>
-                <ul class="project-points">
-                    <li>Executable entry price</li>
-                    <li>Spread and orderbook depth</li>
-                    <li>Slippage at selected size</li>
-                    <li>Exit-liquidity risk</li>
-                </ul>
-                <p class="note">No wallet. No trading. No predictions. No financial advice. Execution quality only.</p>
-                <div class="buttons">
-                    <a href="https://realitygap.openutilitylab.com/" class="button" target="_blank" rel="noopener noreferrer">Open RealityGap</a>
-                    <a href="https://realitygap.openutilitylab.com/polymarket-execution-checker/" class="button" target="_blank" rel="noopener noreferrer">Execution Checker</a>
-                    <a href="https://realitygap.openutilitylab.com/learn/" class="button" target="_blank" rel="noopener noreferrer">Learn hub</a>
-                    <a href="https://realitygap.openutilitylab.com/polymarket-market-check-examples/" class="button" target="_blank" rel="noopener noreferrer">Examples</a>
-                </div>
-            </div>
-
-            <div class="project-card">
-                <img class="oul-project-art" src="/assets/f03/arena.svg" width="480" height="144" alt="" loading="lazy" decoding="async">
-                <h3>BTC 15m Arena</h3>
-                <p class="status">Simulation-only mock route shell</p>
-                <p>A static Open Utility Lab surface for execution-risk and bot-behavior research around BTC 15-minute binary-market scenarios.</p>
-                <ul class="project-points">
-                    <li>Focuses on free-roll, lock profit, late hedge, and no-trade decisions.</li>
-                    <li>Designed for future replay and paper-trading research before any live data work.</li>
-                    <li>No wallet, no orders, no financial advice, and no profitability claims.</li>
-                </ul>
-                <div class="buttons">
-                    <a href="/btc-15m-arena/" class="button">Open BTC 15m Arena</a>
-                </div>
-            </div>
-
-            <div class="project-card">
-                <img class="oul-project-art" src="/assets/f03/mtg.svg" width="480" height="144" alt="" loading="lazy" decoding="async">
-                <h3>MTGSynergy</h3>
-                <p class="status">Public project</p>
-                <p>A client-side semantic analysis project for Magic: The Gathering cards, focused on deterministic rules modeling, Oracle text interpretation, and explainable card interaction analysis.</p>
-                <ul class="project-points">
-                    <li>Independent project with its own public domain.</li>
-                    <li>Semantic modeling, test-driven development, and rules-aware analysis.</li>
-                    <li>Built as a practical demonstration of AI-assisted software direction with strong human control.</li>
-                </ul>
-                <div class="buttons">
-                    <a href="https://mtgsynergy.com" class="button" target="_blank" rel="noopener noreferrer">Open MTGSynergy</a>
-                </div>
-            </div>
-
-            <div class="project-card">
-                <img class="oul-project-art" src="/assets/f03/spectral.svg" width="480" height="144" alt="" loading="lazy" decoding="async">
-                <h3>SpectralCode</h3>
-                <p class="status">Research project</p>
-                <p>An experimental research project for detecting persistent structure in noisy traces and reconstructing latent states from incomplete or distorted signals.</p>
-                <ul class="project-points">
-                    <li>Focused on structure, signal interpretation, and diagnostic reasoning.</li>
-                    <li>Presented publicly as a careful technical case study, without exposing private internals.</li>
-                    <li>Part of Open Utility Lab's broader work on practical AI-assisted research systems.</li>
-                </ul>
-                <div class="buttons">
-                    <a href="https://www.spectral-code.org/" class="button" target="_blank" rel="noopener noreferrer">Open SpectralCode</a>
-                </div>
-            </div>
-        </section>
 
         <section id="contact">
             <h2>Contact</h2>
