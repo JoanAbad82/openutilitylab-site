@@ -19,6 +19,13 @@
   "accepted_upstream": [
     {
       "author": "JoanAbad82",
+      "number": 303,
+      "repo": "skillshield-hq/skillshield",
+      "title": "feat: add offline synthetic false-positive benchmark core",
+      "url": "https://github.com/skillshield-hq/skillshield/pull/303"
+    },
+    {
+      "author": "JoanAbad82",
       "number": 7,
       "repo": "tonydzi/harness-abc-bench",
       "title": "test: reject shallow repositories in keep rate measurement",
@@ -44,13 +51,6 @@
       "repo": "tonydzi/harness-abc-bench",
       "title": "Add reproducible snapshot-cohort keep rate measurement",
       "url": "https://github.com/tonydzi/harness-abc-bench/pull/6"
-    },
-    {
-      "author": "JoanAbad82",
-      "number": 17,
-      "repo": "evapatel123/GitScope",
-      "title": "fix: match complete technology tokens in project recommendations",
-      "url": "https://github.com/evapatel123/GitScope/pull/17"
     }
   ],
   "contribution_tasks": [
@@ -63,6 +63,6 @@
     }
   ],
   "external_inbound": [],
-  "generated_at": "2026-12-11T00:19:04Z",
+  "generated_at": "2026-12-12T23:11:30Z",
   "schema": "GITHUB_PORTFOLIO_PULSE_V1"
 }
