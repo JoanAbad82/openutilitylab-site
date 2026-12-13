@@ -5,6 +5,14 @@
   "canonical_branch": "main",
   "live_url": "https://openutilitylab.com/",
   "license": "Apache-2.0",
+  "license_scope": "Repository source and documentation; explicit asset exceptions apply.",
+  "license_exceptions": {
+    "assets/f03/canva-hero.webp": {
+      "repository_license_applies": false,
+      "notice": "assets/f03/CANVA-ASSET-NOTICE.txt",
+      "additional_license_granted": false
+    }
+  },
   "canonical_sources": [
     "README.md",
     "AGENTS.md",

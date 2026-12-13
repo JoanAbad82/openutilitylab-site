@@ -1,0 +1,9 @@
+Open Utility Lab — asset-specific licensing notice
+File: assets/f03/canva-hero.webp
+SHA-256: f750c210c7e045d685e2cf8e0137811a8149e7241ceb4e1b5a900fd7ea55b933
+This is the complete, flattened, optimized concept illustration created for Open Utility Lab using Canva AI, exported on 2026-12-13. AI provenance metadata from the original export is preserved.
+The repository's Apache License 2.0 does not apply to this illustration. No additional license to this asset or to underlying third-party content is granted by this repository. Use is subject to applicable law and Canva's AI Product Terms and, where applicable, its Content License Agreement.
+https://www.canva.com/policies/ai-product-terms/
+https://www.canva.com/policies/content-license-agreement/
+The asset is included solely as the website's rendered illustration, not as a downloadable design library, editable template, source-layer collection or separately licensed stock asset. The original export and individual layers are not distributed. This notice does not claim exclusive copyright.
+The existing licensing of all other repository files remains unchanged.
