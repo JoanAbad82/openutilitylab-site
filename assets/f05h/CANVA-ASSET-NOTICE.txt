@@ -1,0 +1,9 @@
+Open Utility Lab — asset-specific licensing notice
+assets/f05h/security-editorial.webp SHA-256 2aa2d9c4e3fb2c34f7ab08aed6d08b04615460a1acf70465f48d4bb9dece7fbf
+assets/f05h/realitygap-editorial.webp SHA-256 972d70e56eb2263f2a202306b5a3c4ccd0c3b392216c9772dc1fc219c31e944c
+assets/f05h/mtg-editorial.webp SHA-256 754149e27ffa5d0f1011db5b337c09ef9d65722d8d7c8fed0ad2a448737676ea
+The three conceptual illustrations are flattened editorial excerpts of the private Canva AI design OUL Editorial Trio (DAHdmzE7Qzg), exported 2026-12-13. Each uses a cropped composite scene with a blurred extension of that scene; not actual UI, market data, security certification or card art. Original AI XMP and EXIF metadata are preserved exactly.
+The repository's Apache License 2.0 does not apply to these illustrations. No additional license to these assets or underlying third-party content is granted. Use subject to applicable law, Canva AI Product Terms and applicable Content License Agreement.
+https://www.canva.com/policies/ai-product-terms/
+https://www.canva.com/policies/content-license-agreement/
+No distribution of original Canva design or source layers; no standalone stock license or claim of exclusive copyright. All other repository licensing remains unchanged.
