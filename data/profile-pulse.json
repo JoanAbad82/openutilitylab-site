@@ -19,6 +19,13 @@
   "accepted_upstream": [
     {
       "author": "JoanAbad82",
+      "number": 144,
+      "repo": "Jwuthri/Tracely-ai",
+      "title": "fix: preserve validated usage for incomplete Decisions API responses",
+      "url": "https://github.com/Jwuthri/Tracely-ai/pull/144"
+    },
+    {
+      "author": "JoanAbad82",
       "number": 631,
       "repo": "adhit-r/fairmind",
       "title": "docs: require PostgreSQL in contributor setup",
@@ -44,13 +51,6 @@
       "repo": "chrisguidry/docket",
       "title": "Fix dependency injection for positional-only task parameters",
       "url": "https://github.com/chrisguidry/docket/pull/678"
-    },
-    {
-      "author": "JoanAbad82",
-      "number": 111,
-      "repo": "RimantasZ/contextspy",
-      "title": "fix(db): repair legacy provider-response index",
-      "url": "https://github.com/RimantasZ/contextspy/pull/111"
     }
   ],
   "contribution_tasks": [
@@ -63,6 +63,6 @@
     }
   ],
   "external_inbound": [],
-  "generated_at": "2026-12-17T14:27:16Z",
+  "generated_at": "2026-12-18T13:59:22Z",
   "schema": "GITHUB_PORTFOLIO_PULSE_V1"
 }
