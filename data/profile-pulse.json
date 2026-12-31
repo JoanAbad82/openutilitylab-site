@@ -19,6 +19,13 @@
   "accepted_upstream": [
     {
       "author": "JoanAbad82",
+      "number": 462,
+      "repo": "skillshield-hq/skillshield",
+      "title": "Record reviewed SG-022 benchmark adjudications",
+      "url": "https://github.com/skillshield-hq/skillshield/pull/462"
+    },
+    {
+      "author": "JoanAbad82",
       "number": 359,
       "repo": "skillshield-hq/skillshield",
       "title": "fix(benchmark): preserve observations during adjudication",
@@ -44,13 +51,6 @@
       "repo": "aakash1552005/rerunner",
       "title": "feat(otel): export measured tool latency and GenAI usage over OTLP/HTTP",
       "url": "https://github.com/aakash1552005/rerunner/pull/253"
-    },
-    {
-      "author": "JoanAbad82",
-      "number": 144,
-      "repo": "Jwuthri/Tracely-ai",
-      "title": "fix: preserve validated usage for incomplete Decisions API responses",
-      "url": "https://github.com/Jwuthri/Tracely-ai/pull/144"
     }
   ],
   "contribution_tasks": [
@@ -63,6 +63,6 @@
     }
   ],
   "external_inbound": [],
-  "generated_at": "2026-12-27T14:39:41Z",
+  "generated_at": "2026-12-31T15:25:22Z",
   "schema": "GITHUB_PORTFOLIO_PULSE_V1"
 }
